@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --theme-bg-color: 0, 0%, 100%, 82%;
+    --dm-background:0, 0%, 100%, 91%;
+
+    --background:0, 0%, 100%, 88%;
+    --foreground: 222.2 84% 4.9%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --card: rgb(146 151 179 / 13%);
+    --card-foreground: 222.2 84% 4.9%;
+
+    --border: 0 0% 100% / 35%;;
+    --input: 214.3 31.8% 91.4%;
+
+    --inactive: 0 0% 20%;
+
+    --heroui-default: 240 4.88% 83.92%;
+    --bg-content1:0 0% 100%;
+
+    --hover-menu-bg: 214, 100%, 97%, 100%;
+    --active-menu-bg: 214, 95%, 92%, 100%;
+
+    --primary: #2a68fa;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 0, 0%, 100%, 86%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --theme-bg-color: 222, 25%, 8%, 78%;
+    --dm-background:222, 25%, 8%, 95%;
+
+    --background: 222, 25%, 8%, 82%;
+    --foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --inactive: 227 12% 50% / 78%;
+
+    --heroui-default: 240 5.26% 26.08%;
+    --bg-content1: 240 5.88% 10%;
+
+    --hover-menu-bg: 222, 28%, 20%, 92%;
+    --active-menu-bg: 222, 88%, 58%, 78%;
+
+    --card: rgb(146 151 179 / 13%);
+    --card-foreground: 210 40% 98%;
+
+    --border: 227 12% 50% / 25%;
+    --input: 217.2 32.6% 17.5%;
+
+    --primary: #2a68fa;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 222, 25%, 8%, 82%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* 毛玻璃面板 - 用于header/footer/aside */
+  .glass-panel {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.96));
+    backdrop-filter: blur(18px);
+  }
+
+  .dark .glass-panel {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.92));
+  }
+
+  /* 图标按钮通用样式 */
+  .btn-icon {
+    @apply p-2 rounded-full hover:bg-hoverMenuBg transition;
+  }
+}

@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Frontend build outputs
+dist/
+.vite/
+
+# Java build outputs
+target/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime logs and local reports
+*.log
+*.out.log
+*.err.log
+mp3-search-report.txt
+
+# Archives and temporary bundles
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Uploaded runtime files
+uploads/
+
+# Local env files
+.env.local
+.env.*.local

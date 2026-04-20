@@ -1,0 +1,18 @@
+spring:
+  mail:
+    host: 127.0.0.1
+    port: 2525
+    username: e2e@local.test
+    password: e2e-password
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+            required: false
+          ssl:
+            enable: false
+          socketFactory:
+            port: 2525
+            class:
